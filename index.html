@@ -137,8 +137,8 @@
           <div class="texto reveal">
             <p data-i18n-html="about.p1">
               Soy Franyer López, Ingeniero de Confiabilidad en el sector oil &amp; gas
-              (Campo Rubiales, Ecopetrol) con formación en Ingeniería de Sistemas e
-              <strong>Inteligencia Artificial</strong>. Combino experiencia real de
+              (Campo Rubiales, Ecopetrol), Ingeniero de Sistemas y
+              <strong>Especialista en Inteligencia Artificial</strong>. Combino experiencia real de
               campo — inspecciones ambientales, cumplimiento normativo — con desarrollo
               de software: construyo pipelines de datos, dashboards y LLMs integrados
               en producción que resuelven problemas reales de mi propia operación.
@@ -223,6 +223,40 @@
       <div class="proyectos">
         <h2 id="proyectos" class="reveal" data-i18n="projects.title">PROYECTOS</h2>
         <div class="contenido">
+          <article class="card card-destacada reveal">
+            <div class="card-body">
+              <span class="badge" data-i18n="projects.featuredBadge">Proyecto destacado</span>
+              <h4>Gestor de Fugas OGI</h4>
+              <p class="card-tags">
+                FastAPI · SQLAlchemy · PWA · JWT · Docker · GitHub Actions
+              </p>
+              <p data-i18n="projects.p8desc">
+                Gestiona el ciclo de vida de las fugas detectadas con cámara OGI:
+                detección, reparación y re-inspección. Plazos configurables con
+                semáforo, priorización automática, permisos por rol (inspector,
+                supervisor, cuadrilla), bitácora de cada cambio y tablero de KPIs.
+                PWA móvil con 30 pruebas automatizadas; la demo usa datos sintéticos.
+              </p>
+              <div class="card-links">
+                <a
+                  href="https://github.com/franyer98/gestor-fugas-ogi"
+                  target="_blank"
+                  rel="noopener"
+                  data-i18n="projects.viewCode"
+                  >Ver código</a
+                >
+                <a
+                  href="https://gestor-fugas-ogi.onrender.com/"
+                  target="_blank"
+                  rel="noopener"
+                  class="secundario"
+                  data-i18n="projects.liveDemo"
+                  >Ver demo en vivo</a
+                >
+              </div>
+            </div>
+          </article>
+
           <article class="card card-destacada reveal">
             <div class="card-body">
               <span class="badge" data-i18n="projects.featuredBadge">Proyecto destacado</span>
@@ -486,6 +520,6 @@
         </div>
       </footer>
     </main>
-    <script src="index.js?v=6"></script>
+    <script src="index.js?v=7"></script>
   </body>
 </html>
